@@ -7,7 +7,7 @@ Atuo na construção de soluções analíticas completas — desde a extração 
 ---
 
 ### 🛠️ Stack Tecnológica & Ferramentas
-* **Análise & Consultas:** SQL, DAX, Power Query
+* **Análise & Consultas:** SQL, DAX, Power Query, Excel
 * **Modelagem & Banco de Dados:** Modelagem Dimensional (Star Schema), PostgreSQL, pgAdmin
 * **Business Intelligence & Visualização:** Power BI, Dashboards Executivos, Storytelling com Dados
 * **Controle de Versão:** Git, GitHub
